@@ -9,8 +9,12 @@ A minimal bump allocator in C demonstrating memory alignment and arena-style all
 - arena reset — free everything at once by rewinding the heap pointer
 
 ## build & run
+```
 make
+```
+```
 make run
+```
 
 ## note
 after `allocator_reset()`, any previously allocated pointers (`a`, `b`) are dangling, accessing them is undefined behavior. this is the tradeoff of arena allocation.
