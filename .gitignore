@@ -1,2 +1,4 @@
 allocator
 *.o
+test_allocator
+demo
