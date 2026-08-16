@@ -1,2 +1,4 @@
-allocator
+/target
 *.o
+/alloc
+/test_allocator
